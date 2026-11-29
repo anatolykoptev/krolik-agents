@@ -154,7 +154,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how to submit new agents.
 
 These agents build and operate a wider set of open-source AI-infrastructure projects:
 
-- [vaelor](https://krolik.tools) — code intelligence MCP for AI agents: semantic search, call graphs, dataflow, PR review across 16 languages
+- [vaelor](https://vaelor.ai) — code intelligence MCP for AI agents: semantic search, call graphs, dataflow, PR review across 16 languages
 - [MemDB](https://memdb.ai) — self-hosted long-term memory database for AI agents
 - [dozor](https://github.com/anatolykoptev/dozor) — AI-first server monitoring via MCP
 - [go-mcpserver](https://github.com/anatolykoptev/go-mcpserver) — bootstrap library for Go MCP servers
